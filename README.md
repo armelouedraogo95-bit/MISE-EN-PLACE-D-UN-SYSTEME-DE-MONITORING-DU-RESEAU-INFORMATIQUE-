@@ -1,0 +1,2 @@
+# MISE-EN-PLACE-D-UN-SYSTEME-DE-MONITORING-DU-RESEAU-INFORMATIQUE-
+Ce document présente l’ensemble des commandes réseau utilisées dans le cadre de la mise en place du système de monitoring du réseau BLR de la SONABEL. Les commandes sont présentées de manière académique, comme dans un mémoire de licence professionnelle, en s’appuyant strictement sur les adresses IP et l’architecture décrites dans le rapport.
